@@ -1,0 +1,71 @@
+.scheduled-class {
+    transition: all 0.3s ease;
+    background: #ffffff;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+
+}
+.scheduled-class:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(0, 123, 255, 0.15);
+    border-color: #007bff30;
+}
+.teacher-left {
+    flex: 1;
+}
+.teacher-right {
+    text-align: right !important;
+    flex-shrink: 0;
+}
+.teacher-left h6 {
+    font-size: 1rem;
+}
+.teacher-badge {
+    font-size: 0.75rem;
+}
+.teacher-desc {
+    line-height: 1.4;
+    color: #666;
+}
+.hover-card {
+    transition: 0.3s ease-in-out;
+}
+.hover-card:hover .btn {
+    background: #0056b3 !important;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    transition: 0.3s;
+}
+.teacher-price {
+    font-size: 1rem;
+}
+.teacher-duration {
+    font-size: 0.8rem;
+}
+
+@media (max-width: 768px) {
+    .scheduled-class {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .teacher-right {
+        width: 100%;
+        text-align: left !important;
+        margin-top: 10px;
+    }
+}
+@media (max-width: 576px) {
+    .badge {
+        margin-left: 0 !important;
+        font-size: 10px !important;
+        display: inline-block !important; /* default responsive display */
+    }
+    ._stu_dash{
+        padding-bottom: 120px;
+    }
+}
+
+a.rounded-circle {
+    padding: 10px 0 0 0;
+}

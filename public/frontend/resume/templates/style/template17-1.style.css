@@ -1,0 +1,365 @@
+body {
+      font-family: Arial, sans-serif;
+      background-color: #f8f9fa;
+    }
+   .resume17 .page {
+  width: 270mm;
+  height: auto;
+  min-height: 350mm;
+  background: #fff;
+  margin: 20px auto;
+  padding: 20mm;
+  box-sizing: border-box;
+  box-shadow: 0 0 8px rgba(0,0,0,0.2);
+}
+
+/* ----------- Print/Download ----------- */
+@page {
+  size: A4;
+  margin: 0;
+}
+
+@media print {
+  body {
+    background: none;
+  }
+  .resume17 .page {
+    width: 210mm !important;
+    height: 297mm !important;
+    padding: 15mm;
+    margin: 0 auto;
+    box-shadow: none;
+    page-break-after: always;
+  }
+}
+
+/* ---------- Paper ---------- */
+.resume17 .paper-wrap {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+}
+
+    .resume17 .resume-wrapper {
+      max-width: 900px;
+      margin: 30px auto;
+      background: #fff;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+    .resume17 .resume-header {
+      display: flex;
+      flex-wrap: wrap;
+    }
+    .resume17 .resume-header .photo {
+      flex: 1;
+      background: url("https://via.placeholder.com/300x400") no-repeat center center;
+      background-size: cover;
+      min-height: 220px;
+    }
+    .resume17 .resume-header .info {
+      flex: 2;
+      padding: 20px;
+      text-align: center;
+    margin: 75px 0 0 0;
+    }
+    .resume17 .resume-header .info h2 {
+      font-weight: bold;
+          font-size: 35px;
+    }
+    .resume17 .contact-bar {
+      background: #f15a24c2;
+    color: #fff;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    font-size: 14px;
+    position: relative;
+    bottom: 115px;
+    }
+    .resume17 .contact-bar i {
+      margin-right: 6px;
+    }
+    .resume17 .section-title {
+  font-weight: bold;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+  padding-bottom: 18px;
+  position: relative;
+  display: block;
+  letter-spacing: 1px;
+  font-size: 20px;
+}
+
+.resume17 .section-title::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  height: 3px;
+  width: 100%;
+  background: linear-gradient(to right, #e67535 80px, #ddd 80px);
+  border-radius: 2px;
+}
+
+/* Education & Experience layout */
+.resume17 .edu-exp-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 15px;
+}
+
+.resume17 .edu-exp-date {
+  width: 100px;
+  text-align: right;
+  flex-shrink: 0;
+  font-weight: bold;
+  color: #555;
+}
+
+.resume17 .edu-exp-content {
+  flex: 1;
+  margin-left: 20px;
+}
+
+.resume17 .edu-exp-content b {
+  font-size: 15px;
+  color: #000;
+}
+
+.resume17 .edu-exp-content small {
+  font-style: italic;
+  color: #555;
+}
+
+.resume17 .edu-exp-content p {
+  margin-top: 4px;
+  margin-bottom: 0;
+  text-align: justify;
+  color: #333;
+  word-break: break-all;
+}
+
+    .resume17 .resume-body {
+      padding: 20px;
+      margin: -100px 0 0px 0;
+    }
+    .resume17 .skills li, .expertise li {
+      list-style: none;
+      padding: 3px 0;
+    }
+    .resume17 ul.skills {
+    padding: 0;
+}
+.resume17 ul.expertise {
+    padding: 0;
+}
+    .resume17 .head {
+    display: flex;
+    gap: 100px;
+    }
+   .resume17 ._head1 {
+    display: flex;
+    gap: 70px;
+    }
+   .resume17 .head1 {
+    display: flex;
+    gap: 75px;
+    margin: 20px 0 0 0;
+    }
+    .resume17 i.fa.fa-phone {
+    transform: rotate(90deg);
+}
+   .resume17 .site {
+    font-size: 16px;
+    word-break: break-all;
+    }
+   .resume17 .heading {
+    margin: 15px 0px 0 135px;
+    font-size: 25px;
+    }
+   .resume17 ._contact{
+      padding: 30px 0 30px 0;
+    }
+   .resume17 p._profile {
+    word-break: break-all;
+    }
+   .resume17 p._award {
+    word-break: break-all;
+    }
+   .resume17 p._award1 {
+    word-break: break-all;
+    }
+   .resume17 .language {
+  padding: 0;
+  margin: 0;
+}
+
+.resume17 .language-item {
+  font-size: 16px;
+  margin-bottom: 5px;
+  color: #333;
+}
+
+.resume17 .language-item b {
+  font-weight: bold;
+}
+
+.resume17 .reference {
+  padding: 10px 0;
+}
+
+.resume17 .reference p {
+  font-size: 15px;
+  line-height: 1.6;
+  margin: 0;
+  color: #333;
+  word-break: break-all;
+}
+
+.resume17 .reference p b {
+  font-weight: bold;
+}
+
+
+/* Two-column layout for Language and Reference sections */
+.resume17 .row {
+  display: flex;
+  justify-content: space-between;
+  gap: 30px; /* Adds space between the two columns */
+}
+
+.resume17 .col-md-6 {
+  flex: 1; /* Ensures each column takes half the space */
+  padding: 0 15px;
+}
+/* Project Section Layout */
+.resume17 .project-wrapper {
+  display: flex;
+  justify-content: space-between;
+  margin: 20px 0;
+  align-items: center;
+}
+
+.resume17 .project-wrapper .project-info {
+  flex: 1;
+  margin-right: 20px;
+  
+}
+
+.resume17 .project-wrapper .project-info h6 {
+  font-weight: bold;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+  padding-bottom: 18px;
+  position: relative;
+  display: block;
+  letter-spacing: 1px;
+}
+
+.resume17 .project-wrapper .project-info h6::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  height: 3px;
+  width: 100%;
+  background: linear-gradient(to right, #e67535 80px, #ddd 80px);
+  border-radius: 2px;
+}
+
+.resume17 .project-wrapper .project-info p {
+  text-align: justify;
+  color: #333;
+  word-break: break-all;
+}
+
+.resume17 .project-wrapper .project-img {
+  flex: 1;
+}
+
+.resume17 .project-wrapper .project-img img {
+  max-width: 100%;
+    height: 200px;
+    width: 350px;
+    border-radius: 5px;
+}
+/* Cover Letter Section */
+.resume17 .cover-letter-wrapper {
+  margin: 50px 20px;
+}
+
+.resume17 .cover-letter-content {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.resume17 .cover-left {
+  flex: 1;
+  font-size: 14px;
+  color: #333;
+  min-width: 180px;
+}
+
+.resume17 .cover-left p {
+  margin-bottom: 30px;
+  line-height: 1.6;
+  word-break: break-all;
+}
+
+.resume17 .cover-right {
+  flex: 2;
+  font-size: 14px;
+  color: #333;
+  text-align: justify;
+}
+
+.resume17 .cover-title {
+  font-weight: bold;
+  text-transform: uppercase;
+  margin-bottom: 15px;
+  position: relative;
+  display: inline-block;
+}
+
+.resume17 .cover-title::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -5px;
+  height: 3px;
+  width: 100%;
+  background: linear-gradient(to right, #e67535 80px, #ddd 80px);
+  border-radius: 2px;
+}
+
+.resume17 .cover-right p {
+  margin-bottom: 15px;
+  word-break: break-all;
+}
+
+.resume17 .signature {
+  margin-top: 40px;
+  margin-bottom: 5px;
+  color: #666;
+}
+
+.resume17 .cover-name {
+  font-weight: bold;
+  font-size: 20px;
+  margin-bottom: 0;
+}
+
+.resume17 .cover-role {
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #555;
+}
+
+a.rounded-circle {
+    padding: 10px 0 0 0;
+}

@@ -1,0 +1,586 @@
+:root {
+  --paper-bg: #ffffff;
+  --page-bg: #e6efe6; /* faint outer background like your screenshot */
+  --accent: #f4c6bf; /* blush/pink highlight */
+  --muted: #8b8b8b;
+  --heading: #111;
+}
+
+/* ---------- Base ---------- */
+html, body {
+  height: 100%;
+  font-family: "Montserrat", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  margin: 0;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ---------- Page ---------- */
+.page {
+  width: 270mm;
+  height: auto;
+  min-height: 350mm;
+  background: #fff;
+  margin: 20px auto;
+  padding: 20mm;
+  box-sizing: border-box;
+  box-shadow: 0 0 8px rgba(0,0,0,0.2);
+}
+
+/* ----------- Print/Download ----------- */
+@page {
+  size: A4;
+  margin: 0;
+}
+
+@media print {
+  body {
+    background: none;
+  }
+  .page {
+    width: 210mm !important;
+    height: 297mm !important;
+    padding: 15mm;
+    margin: 0 auto;
+    box-shadow: none;
+    page-break-after: always;
+  }
+}
+
+/* ---------- Paper ---------- */
+.paper-wrap {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+}
+
+.paper {
+  width: 900px;
+  max-width: calc(100% - 40px);
+  background: var(--paper-bg);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+  border-radius: 4px;
+  overflow: hidden;
+  border-left: 10px solid rgba(0,0,0,0.03);
+  position: relative;
+}
+
+.resume-inner {
+  padding: 45px !important;
+  position: relative;
+}
+
+/* ---------- Header ---------- */
+.name-block {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-bottom: 18px;
+}
+
+.name-left {
+  max-width: 60%;
+}
+
+.name-left h1 {
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 54px;
+  line-height: 0.9;
+  margin: 0;
+  font-weight: 700;
+  color: var(--heading);
+  position: relative;
+}
+
+.name-left h1 span {
+  position: relative;
+  display: inline-block;
+  padding-right: 6px;
+  z-index: 0;
+}
+.name-left h1 span::after {
+  content: "";
+  position: absolute;
+  left: 0px;
+  right: 6px;
+  top: 32px;
+  bottom: 10%;
+  height: 35%;
+  background: #f9e2df;
+  z-index: -1;
+  border-radius: 2px;
+}
+
+.name-left .subtitle {
+  color: var(--muted);
+  margin-top: 8px;
+  letter-spacing: 0.08em;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+/* ---------- Contact Box ---------- */
+.contact-box {
+  text-align: right;
+  min-width: 180px;
+  color: #222;
+  font-size: 13px;
+}
+.contact-box .label {
+  font-weight: 600;
+  color: var(--muted);
+  font-size: 11px;
+  text-transform: uppercase;
+}
+.contact-box .value {
+  color: #333;
+  margin-bottom: 8px;
+  display: block;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+/* ---------- Layout ---------- */
+.main-grid {
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  grid-column-gap: 36px;
+  align-items: start;
+}
+
+/* Sidebar */
+.left-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  position: relative;
+}
+.avatar {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  overflow: hidden;
+  margin-bottom: 14px;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.08);
+}
+.section-pair {
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  grid-column-gap: 36px;
+  margin-bottom: 30px;
+}
+
+.section-pair .left-title {
+  font-weight: 700;
+  font-size: 22px;
+  line-height: 1.2;
+  text-transform: capitalize;
+  position: relative;
+}
+
+.section-pair .left-title::after {
+  content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    top: 40px;
+    width: 115px;
+    height: 13px;
+    background: #f4c6bf80;
+    border-radius: 2px;
+}
+.avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.role {
+  font-weight: 700;
+  font-size: 13px;
+  color: var(--muted);
+  text-transform: uppercase;
+  margin-bottom: 18px;
+  letter-spacing: 0.08em;
+}
+
+/* Sidebar Heading */
+.side-heading {
+  position: relative;
+  font-weight: 700;
+  font-size: 14px;
+  text-transform: capitalize;
+  margin: 22px 0 8px 0;
+  display: block;
+  padding-top: 10px;
+}
+.side-heading::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 1px;
+  background: #f0f0f0;
+}
+.side-heading small {
+  display: block;
+  width: 150px;
+  height: 13px;
+  background: #f4c6bf80;
+  margin: -17px 0px 0px 0px;
+  border-radius: 2px;
+}
+
+/* Contact list */
+.contact-list {
+  font-size: 13px;
+  color: #444;
+}
+.contact-list div {
+  margin-bottom: 10px;
+}
+
+/* ---------- Main Content ---------- */
+.section {
+  margin-bottom: 22px;
+}
+.section .title {
+  font-weight: 700;
+  margin-bottom: 10px;
+  color: #222;
+}
+
+.profile {
+  color: #444;
+  line-height: 1.6;
+  font-size: 14px;
+  border-bottom: 1px solid rgba(0,0,0,0.06);
+  padding-bottom: 12px;
+  margin-bottom: 14px;
+}
+.profile-section{
+  display: flex;
+    align-items: flex-start;
+    gap: 150px;
+    word-break: break-all;
+    margin-bottom: 30px;
+}
+
+/* Work */
+.work-item {
+  display: grid;
+  grid-template-columns: 120px 1fr;
+  column-gap: 18px;
+  padding: 12px 0;
+  border-bottom: 1px solid rgba(0,0,0,0.04);
+}
+.work-item .period {
+  color: var(--muted);
+  font-size: 14px;
+  font-weight: 600;
+}
+.work-item .company {
+  font-weight: 700;
+  font-size: 17px;
+  margin-bottom: 6px;
+  color: #222;
+}
+.work-item .desc {
+  color: #444;
+  font-size: 13px;
+  line-height: 1.5;
+  word-break: break-all !important;
+}
+
+/* Education */
+.edu-item {
+  display: grid;
+  grid-template-columns: 120px 1fr;
+  column-gap: 18px;
+  padding: 12px 0;
+  border-bottom: 1px solid rgba(0,0,0,0.04);
+}
+.edu-item .when {
+  color: var(--muted);
+  font-weight: 600;
+}
+
+/* ---------- Notes ---------- */
+.small-note {
+  color: var(--muted);
+  font-size: 13px;
+  margin-top: 6px;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 880px) {
+  .main-grid {
+    grid-template-columns: 1fr;
+  }
+  .left-card {
+    border-right: none;
+    padding-right: 0;
+    border-bottom: 1px solid rgba(0,0,0,0.04);
+    padding-bottom: 18px;
+    margin-bottom: 18px;
+  }
+  .name-left h1 {
+    font-size: 40px;
+  }
+  .contact-box {
+    text-align: left;
+    margin-top: 10px;
+  }
+}
+
+/* ---------- Custom Extra ---------- */
+._social {
+  text-align: left;
+  padding: 0 0 0 50px;
+}
+span._school1 {
+  margin: 242px 0 0 0 !important;
+}
+span._school {
+    margin: 350px 0 0 0 !important;
+}
+span._work,
+span._work1 {
+  font-size: 20px;
+}
+span._university {
+  font-size: 14px;
+}
+.desc {
+  font-size: 14px;
+  word-break: break-all;
+}
+
+/* ---------- Skills ---------- */
+.cv-skills {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  margin: 20px 0 0 0;
+  position: relative;
+  padding: 20px 0 0 0;
+}
+.cv-skills::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 1px;
+  background: #e1e3e1;
+}
+.cv-skills-column {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.cv-skill {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 13px;
+}
+.cv-progress {
+  height: 6px;
+  background: #eee;
+  border-radius: 3px;
+  flex: 1;
+  margin-left: 10px;
+}
+.cv-progress-bar {
+  height: 100%;
+  background: #f4c6bf;
+  border-radius: 3px;
+}
+
+/* ---------- Interests ---------- */
+.cv-interests {
+  display: flex;
+  gap: 0px;
+  flex-wrap: wrap;
+  margin: 25px 0 0 0;
+  position: relative;
+  padding: 40px 0 0 0;
+}
+.cv-interests::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 1px;
+  background: #f0f0f0;
+}
+.cv-interest {
+  text-align: center;
+  min-width: 70px;
+}
+.cv-interest i {
+  font-size: 25px;
+  background: #f4c6bf;
+  padding: 16px;
+  border-radius: 50%;
+  margin-bottom: 8px;
+  color: #222;
+}
+.cv-interest span {
+  font-size: 13px;
+  margin: 0 0 0 6px;
+}
+span.icon1 {
+  font-size: 13px;
+  display: block;
+}
+
+
+/* ---------- References ---------- */
+.cv-references {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  position: relative;
+  margin-top: 25px;
+  padding: 25px 0 0 0;
+}
+.cv-references::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 1px;
+  background: #f0f0f0;
+}
+.cv-reference {
+  font-size: 13px;
+}
+.cv-reference strong {
+  display: block;
+  margin-bottom: 4px;
+}
+
+/* ---------- Footer ---------- */
+.cv-footer {
+  font-size: 12px;
+  margin: 0 0px 0 -22px;
+  color: var(--cv-muted);
+}
+.cv-footer1 {
+  font-size: 12px;
+  margin: 0 34px 0 -8px;
+  color: var(--cv-muted);
+}
+._footer {
+  border-top: 1px solid #f0f0f0;
+  padding: 15px 0 0px 0;
+  margin: 45px 0 0 0;
+}
+.cv-footer i {
+  margin: 0 6px;
+  color: #333;
+  font-size: 20px;
+}
+span._school2 {
+  margin: 130px 0 0 0 !important;
+}
+span._mangager {
+  position: relative;
+  display: inline-block;
+  padding: 0 0 7px 0;
+}
+span._mangager::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 1px;
+  background: #f0f0f0;
+}
+p._phone {
+  padding: 12px 0 0 0;
+}
+p._email {
+  padding: 0px 0 0px 0px;
+  margin: -10px 0 0 0;
+}
+._personal {
+  font-weight: 600;
+}
+._professional {
+  font-weight: 600;
+}
+.main-grid-rows {
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  row-gap: 40px;
+  column-gap: 36px;
+}
+
+.left-label {
+  font-weight: bold;
+  font-size: 24px;
+  text-transform: capitalize;
+  position: relative;
+  align-self: start;
+}
+
+.left-label::after {
+  content: "";
+  display: block;
+  width: 150px;
+  height: 13px;
+  background: #f4c6bf80;
+  border-radius: 2px;
+  margin-top: -20px;
+}
+.labels {
+  font-weight: bold;
+  font-size: 24px;
+  text-transform: capitalize;
+  position: relative;
+  align-self: start;
+}
+
+.labels::after {
+  content: "";
+  display: block;
+  width: 150px;
+  height: 13px;
+  background: #f4c6bf80;
+  border-radius: 2px;
+  margin-top: -20px;
+}
+
+.right-section {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+.cv-footer {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap; /* responsive wrap for multiple icons */
+}
+
+.cv-footer i {
+  margin-right: 6px; /* space between icon & text */
+}
+
+.cv-footer span {
+  display: inline-block;
+  max-width: 90px;  /* adjust as you like */
+  word-wrap: break-word; /* long text wrap ho jaye */
+  vertical-align: middle;
+  line-height: 1.4;
+}
+a.rounded-circle {
+    padding: 10px 0 0 0;
+}

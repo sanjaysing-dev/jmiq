@@ -1,0 +1,515 @@
+/* Resume Wrapper Scope */
+.resume-wrapper {
+  font-family: 'Roboto', Arial, sans-serif;
+  color: #222;
+  margin: 0;
+}
+
+.resume-wrapper .container {
+  background: #f6f6f6;
+  max-width: 900px;
+  height: 1550px;
+  margin: 40px auto;
+  box-shadow: 0 6px 24px rgba(0,0,0,0.2);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.resume-wrapper header {
+  background: #222;
+  color: #FFA400;
+  display: flex;
+  justify-content: space-between;
+  padding: 35px;
+  align-items: center;
+}
+
+.resume-wrapper header .profile-info h1 {
+  font-size: 3em;
+  font-weight: bold;
+  line-height: 1.1;
+  margin: 0;
+  color: #FFA400;
+}
+
+.resume-wrapper .header-left {
+  display: flex;
+  align-items: center;
+}
+
+.resume-wrapper .profile-pic {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background: #ddd;
+  margin-right: 25px;
+  object-fit: cover;
+  border: 5px solid #FFA400;
+}
+
+.resume-wrapper header .title {
+  font-size: 1.2em;
+  color: #fff;
+  margin-top: 10px;
+  font-weight: 400;
+  margin-bottom: 0;
+}
+
+.resume-wrapper header .contacts {
+  color: #fff;
+  position: relative;
+  left: 260px;
+}
+
+.resume-wrapper header .contacts p,
+.resume-wrapper header .contacts .social {
+  margin: 6px 0;
+}
+
+.resume-wrapper header .contacts .icon {
+  color: #FFA400;
+  margin-right: 8px;
+}
+
+.resume-wrapper header .contacts .social span {
+  display: block;
+  font-size: 1em;
+  margin-top: 7px;
+}
+
+.resume-wrapper main {
+  display: flex;
+  flex-direction: row;
+}
+
+/* Objectives + Interests */
+.resume-wrapper .objectives-interests {
+  width: 65%;
+  background: #333;
+  height: 250px;
+  color: #fff;
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 25px;
+}
+
+.resume-wrapper .objectives,
+.resume-wrapper .interests {
+  width: 47%;
+}
+
+.resume-wrapper .objectives h2,
+.resume-wrapper .interests h2 {
+  color: #ffc051;
+  margin: 0 0 10px 0;
+  font-size: 25px;
+}
+
+.resume-wrapper .objectives p {
+  font-size: 0.88em;
+  word-break: break-all;
+}
+
+/* Interests Icons */
+.resume-wrapper .interest-icons {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(50px, 1fr));
+  gap: 10px;
+  justify-items: center;
+  align-items: center;
+  margin-top: 20px;
+  max-width: 400px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.resume-wrapper .icon {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: 0.3s;
+}
+
+.resume-wrapper .icon i {
+  font-size: 18px;
+  color: #ffffff;
+}
+
+.resume-wrapper .icon:hover {
+  background: rgba(255,255,255,0.3);
+  transform: scale(1.1);
+}
+
+/* Contact */
+.resume-wrapper .contact-box {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px 40px;
+  background: #222;
+  color: #fff;
+  font-family: Arial, sans-serif;
+}
+
+.resume-wrapper .contact-item,
+.resume-wrapper .social-item {
+  display: flex;
+  align-items: center;
+  width: 45%;
+  position: relative;
+  left: 45px;
+  text-align: left;
+  word-break: break-all;
+}
+p._company {
+    word-break: break-all;
+    margin: -10px 0 0 0;
+}
+.resume-wrapper .circle-icon {
+  background: #FFA400;
+  color: white;
+  width: 34px !important;
+  height: 34px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 10px;
+  font-size: 16px;
+}
+
+.resume-wrapper .social-item svg {
+  width: 16px;
+  height: 16px;
+}
+
+/* Skills Section */
+.resume-wrapper .skills-section {
+  padding: 30px;
+}
+
+.resume-wrapper .skills-title {
+  font-size: 20px;
+  font-weight: bold;
+  color: #fff;
+  text-align: center;
+  position: relative;
+  display: inline-block;
+  padding: 0 40px;
+}
+
+.resume-wrapper .skills-title::before,
+.resume-wrapper .skills-title::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  width: 35px;
+  height: 2px;
+  background: #fff;
+}
+
+.resume-wrapper .skills-title::before { left: -5px; }
+.resume-wrapper .skills-title::after { right: -5px; }
+
+.resume-wrapper .skill-box {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.resume-wrapper .skill-icon {
+  width: 50px;
+  height: 50px;
+  border: 2px solid #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 22px;
+  margin-right: 15px;
+}
+
+.resume-wrapper .skill-info { flex-grow: 1; }
+.resume-wrapper .skill-name { font-size: 16px; font-weight: 500; }
+.resume-wrapper .stars { color: #0c589a; font-size: 14px; }
+.resume-wrapper .stars .checked { color: #fff; }
+
+/* Skills Sidebar */
+.resume-wrapper .skills {
+  background: #2684C6;
+  color: #fff;
+  width: 25%;
+  padding: 20px 10px 20px 25px;
+  border-top-right-radius: 8px;
+  position: relative;
+  height: 600px;
+  z-index: 1;
+  top: -25px;
+}
+
+.resume-wrapper .skills h2 {
+  font-size: 1.25em;
+  letter-spacing: 1px;
+}
+
+.resume-wrapper .skills li {
+  margin: 17px 0;
+  font-size: 1.1em;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.resume-wrapper .skills .skill-ps::before { content:"PS"; }
+.resume-wrapper .skills .skill-ai::before { content:"AI"; }
+/* keep same pseudo before content definitions */
+
+/* Education + Activities */
+.resume-wrapper .education-activities {
+  display: flex;
+  justify-content: space-between;
+  padding: 30px 30px;
+  background: #f6f6f6;
+  position: relative;
+  top: -354px;
+  width: 66%;
+}
+
+.resume-wrapper .education,
+.resume-wrapper .activities {
+  background: #fff;
+  border-radius: 5px;
+  padding: 9px 20px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+  text-align: center;
+}
+
+.resume-wrapper .education { width: 45%; }
+.resume-wrapper .activities { width: 47%; margin-left: 25px; }
+
+/* Languages */
+.resume-wrapper .languages { 
+  display: flex;
+    width: 560px;
+    gap: 20px;
+    background: #fff;
+    border-radius: 5px;
+    padding: 8px 0px 20px 20px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+    text-align: center;
+    font-size: 1em;
+    z-index: 1;
+    margin: 125px 0 0 0 !important;
+
+    position: absolute;
+    left: 305px;
+ } /* keep scoped like above */
+
+/* Experience */
+.resume-wrapper .experience {
+  background: #e9e9e9;
+  padding: 13px 35px 80px 35px;
+  position: relative;
+  margin: -40px 0 0px 0;
+}
+
+.resume-wrapper .experience h2 {
+  color: #222;
+  font-size: 1.3em;
+  border-bottom: 2px solid #FFA400;
+  padding-bottom: 6px;
+}
+a.rounded-circle {
+    padding: 10px 0 0 0;
+}
+.dskills {
+    width: 35% !important;
+}
+i.far.fa-angle-up {
+    padding: 10px 0 0 0;
+}
+.edu-item {
+            margin-bottom: 23px;
+            padding-bottom: 12px;
+            border-bottom: 1px solid #eee;
+            text-align: left;
+            font-size: 15px;
+        }
+        .edu-item .year {
+            color: #FFA400;
+            font-size: 1.15em;
+            font-weight: bold;
+            margin-right: 10px;
+            vertical-align: middle;
+            display: inline-block;
+            width: 50px;
+        }
+        .edu-item h3 {
+            display: inline;
+            font-size: 1em;
+            font-weight: bold;
+            margin: 0;
+        }
+        .edu-item p {
+            margin: 6px 0 0 0;
+            font-size: 0.8em;
+            color: #444;
+            word-break: break-all;
+        }
+        .activities ul {
+            list-style: none;
+            padding: 0;
+            font-size: 1em;
+        }
+        .activities {
+    width: 47%;
+    background: #fff;
+    border-radius: 5px;
+    padding: 9px 20px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+    text-align: center;
+    font-size: 1em;
+    height: 300px;
+    margin: 0 0 0 25px;
+}
+        .activities ul li {
+            margin-bottom: 13px;
+            text-align: left;
+                line-height: 0.4;
+                word-break: break-all;
+        }
+        p._active {
+    font-size: 13px;
+    font-weight: 600;
+    margin: 14px 0 0 0;
+}
+p._active1 {
+    font-size: 12px;
+    color: #444;
+    margin: 18px 0 0 0;
+}
+.education h2, .activities h2 {
+    color: #222;
+    margin-bottom: 15px;
+    display: inline-block;
+    padding-bottom: 4px;
+    font-size: 25px;
+}
+        .languages-section {
+      width: 163%;
+    padding: 20px;
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    }
+    .lang-title::after {
+          content: "";
+    position: relative;
+    right: -10px;
+    top: -80px;
+    height: 100%;
+    border-right: 2px solid #ded4d4;
+    display: flow;
+    }
+
+    .lang-title {
+      font-weight: bold;
+    font-size: 23px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    width: 100px;
+    position: relative;
+    top: 40px;
+    }
+    .lang-item {
+      flex: 1;
+      text-align: center;
+      font-size: 22px;
+      font-weight: bold;
+      color: #333;
+    }
+    .lang-item i {
+    color: #2684c6;
+    margin-left: 5px;
+    font-size: 15px;
+}
+    .lang-name {
+      display: block;
+      font-size: 12px;
+      font-weight: 600;
+      text-transform: uppercase;
+      margin-top: 5px;
+      color: #2684c6;
+    }
+        .languages {
+            display: flex;
+    width: 537px;
+    gap: 20px;
+    background: #fff;
+    border-radius: 5px;
+    padding: 8px 0px 20px 20px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+    text-align: center;
+    font-size: 1em;
+    z-index: 1;
+    margin: 40px 0 0 0;
+    position: absolute;
+    left: 336px;
+        }
+        .lang {
+            background: #fff;
+            border-radius: 5px;
+            padding: 9px 20px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+            text-align: center;
+            font-size: 1em;
+            z-index: 1;
+            margin: 10px 0 0 0;
+        }
+        .lang-stars {
+            color: #FFA400;
+            font-size: 1em;
+        }
+        .experience {
+            background: #e9e9e9;
+            padding: 13px 35px 30px 35px;
+            position: relative;
+            bottom: 325px;
+        }
+        .experience h2 {
+            color: #222;
+            font-size: 1.3em;
+            border-bottom: 2px solid #FFA400;
+            padding-bottom: 6px;
+        }
+        .exp-row {
+            display: inline-flex !important;
+            justify-content: space-between;
+            margin-top: 20px;
+            gap: 20px !important;
+        }
+        .exp-row div {
+            background: #fff;
+            border-radius: 6px;
+            padding: 15px 24px;
+            box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+            text-align: center;
+            min-width: 100px;
+            font-size: 1em;
+                width: 185px;
+        }
+        .exp-row div span {
+            color: #FFA400;
+            font-size: 1.1em;
+            font-weight: bold;
+            display: block;
+        }
+
+        span._facebook {
+    width: 19% !important;
+}
+span._envelop {
+    width: 20%;
+}  

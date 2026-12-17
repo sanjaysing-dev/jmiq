@@ -1,0 +1,214 @@
+.section-title {
+      font-size: 22px;
+      font-weight: 600;
+      margin-bottom: 25px;
+      padding-bottom: 8px;
+    }
+    .video-card {
+      border: 1px solid #ddd;
+      border-radius: 6px;
+      padding: 15px;
+      margin-bottom: 25px;
+      background: #fff;
+    }
+    .video-thumb {
+      width: 100%;
+      height: 160px;
+      background: #e9ecef url('https://via.placeholder.com/300x160?text=Video') center center no-repeat;
+      border-radius: 6px;
+    }
+    .video-info h5 {
+      font-size: 18px;
+      margin-bottom: 8px;
+    }
+    .video-info p.description {
+      font-size: 14px;
+      color: #666;
+      margin-bottom: 10px;
+    }
+    h6.card-title.fw-bold {
+      margin: 0 0 10px 0px;
+    }
+
+    .meta-row {
+      font-size: 14px;
+      color: #555;
+      margin-top: 12px;
+      display: flex;
+      justify-content: space-between;
+      border-top: 1px solid #eee;
+      padding-top: 8px;
+    }
+    .sidebar-box {
+      border: 1px solid #ddd;
+      border-radius: 6px;
+      padding: 15px;
+      margin-bottom: 20px;
+      background: #fff;
+    }
+    .sidebar-box h5 {
+      font-size: 18px;
+      font-weight: 600;
+      margin-bottom: 15px;
+    }
+    footer {
+      background: #222;
+      color: #fff;
+      padding: 15px;
+      margin-top: 30px;
+    }
+    a.rounded-circle {
+    padding: 10px 0 0 0;
+}
+
+.nice-select.category-filter .list {
+    max-height: 200px;      
+    overflow-y: auto;      
+    overflow-x: hidden;  
+}
+
+@media screen and (max-width: 767px) {
+.skillUI{
+  padding-bottom: 150px;
+}
+}
+
+.col-lg-9 {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); /* 2 cards per row */
+    gap: 1.5rem;
+}
+
+/* Card container */
+.video-card.course-card {
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+    padding: 1rem;
+    display: flex;
+    flex-direction: column; /* stack children vertically */
+    cursor: pointer;
+}
+
+/* Hover effect */
+.video-card.course-card:hover {
+    background-color: #e6f3ff;
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.15);
+}
+
+/* Remove Bootstrap row and col-md-* effects inside cards */
+.video-card.course-card > .row {
+    display: flex;
+    flex-direction: column; /* vertical stack */
+    gap: 1rem;
+    margin: 0; /* override Bootstrap row margin */
+}
+
+/* Video thumbnail full width */
+.video-card.course-card .video-thumb,
+.video-card.course-card iframe,
+.video-card.course-card img {
+    width: 100% !important;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+/* Title styling */
+.video-card.course-card .video-info {
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.video-card.course-card .video-info h5 {
+    margin: 0;
+    font-weight: 600;
+    font-size: 1.1rem;
+}
+
+/* Description text */
+.video-card.course-card .video-info .description {
+    font-size: 0.9rem;
+    color: #555;
+    margin: 0;
+}
+
+/* Watch button */
+.video-card.course-card .video-info .btn {
+    align-self: start;
+    padding: 0.375rem 0.75rem;
+    font-weight: 500;
+    border-radius: 5px;
+    background-color: #007bff;
+    border: none;
+    color: #fff;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+    margin-top: auto; /* push button down if description grows */
+    width: fit-content;
+}
+
+.video-card.course-card .video-info .btn:hover {
+    background-color: #0056b3;
+}
+
+/* Meta row below */
+.meta-row {
+    font-size: 0.85rem;
+    color: #777;
+    margin-top: 1rem;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+/* Responsive: 1 column on smaller screens */
+@media (max-width: 991px) {
+    .col-lg-9 {
+        grid-template-columns: 1fr;
+    }
+}
+/* ✅ Force remove Bootstrap gutters and spacing inside video cards */
+.video-card .row,
+.video-card .row.g-3 {
+  --bs-gutter-x: 0 !important;
+  --bs-gutter-y: 0 !important;
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+}
+
+.video-card .row.g-3 > div {
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+}
+
+/* ✅ Make the video or thumbnail fully stretch */
+.video-card .video-thumb {
+  width: 100% !important;
+  height: 400px; /* fixed height */
+  margin: 0 !important;
+  padding: 0 !important;
+  border-radius: 0 !important;
+  overflow: hidden;
+  background: #000;
+}
+
+/* ✅ Make iframe or img fill perfectly */
+.video-card .video-thumb iframe,
+.video-card .video-thumb img {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover !important;
+  display: block !important;
+  border: none !important;
+}
+
+/* ✅ Optional: card cleanup */
+.video-card {
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  background: #fff;
+}

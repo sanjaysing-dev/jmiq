@@ -1,0 +1,292 @@
+.nice-select.form-control {
+    border: solid 1px #dee2e6;
+    border-radius: 5px;
+    padding: 1.375rem .75rem;
+}
+.form-control {
+    padding: 1.375rem .75rem !important;
+}
+    .edu-action {
+      width: 40px;
+      height: 40px;
+      font-size: 20px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 6px;
+    }
+    .edu-add {
+      background-color: #0d6efd;
+      color: white;
+    }
+    .edu-remove {
+      background-color: #dc3545;
+      color: white;
+    }
+    button#addEducation {
+    width: auto !important;
+    color: white;
+    background-color: #0d6efd;
+}
+
+.field-error {
+    border: 2px solid red !important;
+}
+
+button.btn.edu-action.edu-remove{
+    width: auto !important;
+    color: white;
+    background-color: #dc3545;
+    position: relative;
+    top: 697px;
+    width: 5% !important;
+    padding: 0 0 0 0 !important;
+    height: 5%;
+}
+    button#addProject {
+    width: auto !important;
+    color: white;
+    background-color: #0d6efd;
+}
+button.btn.action-btn.delete-btn {
+    width: auto !important;
+    color: white;
+    background-color: #0d6efd;
+}
+    .action-btn {
+      width: 40px;
+      height: 40px;
+      font-size: 20px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 6px;
+      background-color: #0d6efd;
+    }
+    .add-btn {
+      background-color: #0d6efd;
+      color: white;
+    }
+    .delete-btn {
+      background-color: #dc3545;
+      color: white;
+    }
+    .exp-card {
+      border-radius: .75rem;
+      position: relative;
+      padding-top: 2.5rem;
+    }
+    .exp-actions {
+      position: absolute;
+      top: -15px;
+      right: 10px;
+      display: flex;
+      gap: .5rem;
+    }
+    .circle-btn {
+      border-radius: 50%;
+      width: 32px;
+      height: 32px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border: none;
+      color: #fff;
+    }
+    .btn-add { background: #0d6efd; }
+    .btn-add:hover { background: #0b5ed7; }
+    .btn-remove { background: #dc3545; }
+    .btn-remove:hover { background: #bb2d3b; }
+    .w-80 {
+    width: 85% !important;
+}
+input[type="file"] {
+    line-height: 15.5px !important;
+  }
+
+   input[type="file"] {
+    padding: 15px 0px 30px 10px !important
+}
+.user-form .nice-select .list {
+    max-height: 200px;   /* control dropdown height */
+    overflow-y: auto;    /* enable scrolling */
+}
+
+.user-form .nice-select .list .option {
+    font-size: 14px;
+    padding: 10px 15px;
+    color: var(--color-black);
+    font-weight: 400;
+    line-height: 1.4;
+}
+a.rounded-circle {
+    padding: 10px 0 0 0 !important;
+}
+button._lang {
+    position: relative;
+    bottom: 23px;
+}
+.user-form button {
+    display: block;
+    width: 35% !important;
+    border-radius: 3px;
+    transition: 0.3s;
+    /* padding: 10px 30px; */
+    font-size: 18px;
+}
+
+/* highlight all invalid fields visually */
+.field-error {
+    border-radius: 6px !important;
+    box-shadow: 0 0 6px rgba(231, 76, 60, 0.5);
+}
+
+/* ✅ Specific fix for Bootstrap Select (selectpicker) */
+.bootstrap-select .dropdown-toggle.field-error {
+    border-color: #e74c3c !important;
+    box-shadow: 0 0 6px rgba(231, 76, 60, 0.5);
+}
+
+.field-error,
+.bootstrap-select .dropdown-toggle.field-error,
+.select2-container .select2-selection.field-error {
+    border: 2px solid #dc3545 !important;
+    box-shadow: 0 0 3px rgba(220, 53, 69, 0.5);
+}
+
+.field-error:focus {
+    outline: none;
+    box-shadow: 0 0 5px rgba(220, 53, 69, 0.8);
+}
+
+
+.custom-error-modal {
+    max-height: 400px;
+    overflow-y: auto;
+    text-align: left;
+    padding-right: 10px;
+}
+
+.custom-error-modal ul {
+    padding-left: 20px;
+    margin: 0;
+}
+
+.custom-error-modal li {
+    margin-bottom: 8px;
+    font-size: 14px;
+    line-height: 1.4;
+}
+.uprow {
+    padding: 25px 40px 0 40px;
+}
+.uprow1 {
+    padding: 0px 40px 0 40px;
+}
+textarea#profile_summary {
+    border: none;
+}
+.remove-skill {
+    width: 5% !important;
+    padding: 0px 0 0 0 !important;
+}
+.remove-act {
+    width: 5% !important;
+    padding: 0px 0 0 0 !important;
+}
+button.btn.btn-danger.remove-act.w-50._lang {
+    padding: 0 !important;
+    margin: 75px 0 0 0;
+    width: 85% !important;
+}
+.remove-port {
+    width: 5% !important;
+    padding: 0px 0 0 0 !important;
+}
+button.btn.btn-danger.remove-port.w-50._lang {
+    padding: 0 !important;
+    margin: 75px 0 0 0;
+    width: 85% !important;
+}
+.remove-graphic-design{
+    width: 5% !important;
+    padding: 0px 0 0 0 !important;
+}
+.remove-uiux-design{
+    width: 5% !important;
+    padding: 0px 0 0 0 !important;
+}
+.remove-honor-award{
+    padding: 0px 25px 0 21px !important;
+}
+.remove-reference{
+    padding: 0px 25px 0 21px !important;
+}
+.remove-new-education {
+    position: relative;
+    left: 970px;
+    padding: 0 0 0 0 !important;
+}
+.remove-spring-education1{
+    position: relative;
+    left: 970px;
+    padding: 0 0 0 0 !important;
+}
+._edu_remove {
+    position: relative;
+    top: 605px;
+    padding: 0 30px 0 18px !important;
+}
+button.btn.btn-danger.btn-sm.delete-btn {
+    position: relative;
+    top: 595px;
+    width: 5% !important;
+    padding: 0 !important;
+}
+button._language1 {
+    width: 5% !important;
+    padding: 0px 29px 0px 24px !important;
+}
+button.btn.btn-danger.remove-lang.w-50._lang {
+    padding: 0 !important;
+}
+button.btn.btn-danger.remove-soft-skill.w-50 {
+    padding: 0 !important;
+}
+
+.preview-temp {
+    float: right;
+    margin: 0 75px 0 0;
+}
+
+.uprow2 {
+    padding: 0px 40px 0 30px;
+}
+.card-header.bg-primary.text-white.d-flex.justify-content-between.align-items-center h4 {
+    color: #fff !important;
+}
+.card-header.bg-primary.text-white h4 {
+    color: #fff !important;
+}
+
+@media screen and (max-width: 767px) {
+.mobui {
+    padding-bottom: 160px;
+}
+.alert-section {
+    padding: 50px 0 0px 0;
+}
+}
+.select2-container--default.select2-container--focus .select2-selection--multiple {
+    border: none !important;
+    outline: 0;
+}
+.select2-container--default .select2-selection--multiple {
+    border: none !important;
+    
+}
+.select2-container--default .select2-selection--multiple .select2-selection__rendered {
+    
+    border: 1px solid #E0E0E0 !important;
+    border-radius: 5px;
+}

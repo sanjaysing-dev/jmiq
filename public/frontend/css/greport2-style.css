@@ -1,0 +1,113 @@
+body {
+      background: #f4f4f4;
+      font-family:
+        -apple-system,
+        BlinkMacSystemFont,
+        "Segoe UI",
+        Roboto,
+        Helvetica,
+        Arial,
+        "Apple Color Emoji",
+        "Segoe UI Emoji",
+        "Segoe UI Symbol",
+        sans-serif;
+      color: var(--highcharts-neutral-color-100, #353535);
+    }
+    body, html {
+    overflow-x: hidden;
+}
+    .sidebar {
+      width: 230px;
+    background: #1a3b5d;
+    color: #fff;
+    min-height: 100vh;
+    position: relative;
+    left: 0;
+    bottom: 15px;
+    padding-top: 20px;
+    padding-bottom: 130px;
+    }
+    .sidebar a {
+      display: block;
+      color: #fff;
+      text-decoration: none;
+      padding: 12px 25px;
+      font-size: 15px;
+      border-left: 3px solid transparent;
+      position: relative;
+    }
+    .sidebar a::before {
+    content: "";
+    position: absolute;
+    left: 12px;
+    top: 0;
+    width: 192px;
+    height: 100%;
+    background: transparent;
+    transition: 0.3s;
+    border-bottom: 1px solid;
+}
+
+.main-container {
+      max-width: 970px;
+      margin: 0 40px;
+      background: #fff;
+      border: 2px solid #000;
+      box-shadow: 0 4px 30px rgba(80,80,120,0.08);
+      padding: 30px 18px 44px 18px;
+    }
+    .chart-legend-row {
+      display: flex;
+      gap: 10px;
+      align-items: flex-start;
+    }
+    .highcharts-figure {
+      flex: 1;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-width: 320px;
+      max-width: 800px;
+      margin: 1em auto 1em 0;
+      background: #ececec;
+      padding: 24px 0;
+    }
+    .legend-group {
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+      margin-left: 40px;
+      margin-top: 40px;
+      min-width: 190px;
+    }
+    .legend-btn {
+      font-size: 1.2rem;
+      font-weight: 600;
+      text-align: center;
+      padding: 13px 0 13px 0px;
+      border: none;
+      box-shadow: none;
+      width: 250px;
+      transition: transform 0.15s;
+      letter-spacing: 0.01em;
+      border: 2px solid #000;
+    }
+    .legend-study { background: #6f4c97; color: #fff;}
+    .legend-sports { background: #356fb0; color: #fff;}
+    .legend-extra { background: #4f782e; color: #fff;}
+    .legend-lang { background: #e87a23; color: #fff;}
+    .legend-other { background: #b53f3c; color: #fff;}
+    @media (max-width: 1000px) {
+      .chart-legend-row { flex-direction: column; align-items: center; }
+      .legend-group { margin-left: 0; margin-top: 28px;}
+      .highcharts-figure { margin: 1em auto; }
+    }
+    g.highcharts-exporting-group {
+      display: none;
+    }
+    text.highcharts-credits {
+      display: none;
+    }
+a.rounded-circle {
+    padding: 10px 0 0 0;
+}

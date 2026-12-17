@@ -1,0 +1,171 @@
+input, select, textarea, .nice-select {  
+        border: 1px solid #E0E0E0 !important ;
+        height: 40px !important;
+        padding: 0px 10px 0 15px !important;
+    }
+
+    body {
+      background: #fff;
+      font-family: 'Inter', sans-serif;
+    }
+
+    .teacher-wrapper {
+      max-width: 900px;
+      margin: 40px auto;
+    }
+
+    .teacher-card {
+      border-radius: 10px;
+      padding: 20px;
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .teacher-img {
+      width: 140px;
+      height: 140px;
+      border-radius: 8px;
+      object-fit: cover;
+    }
+
+    .teacher-left {
+      display: flex;
+      gap: 20px;
+      flex: 1;
+    }
+
+    .teacher-name {
+      font-weight: 700;
+      font-size: 1.2rem;
+      margin-bottom: 5px;
+    }
+
+    .teacher-badge {
+      display: inline-block;
+    background-color: #0d6efd;
+    color: #fff;
+    font-size: 0.95rem;
+    padding: 3px 10px;
+    border-radius: 5px;
+    font-weight: 500;
+    margin-bottom: 8px;
+    }
+
+    .teacher-lang {
+      font-size: 0.95rem;
+      color: #444;
+      margin-bottom: 2px;
+    }
+
+    .teacher-desc {
+      font-size: 0.95rem;
+      margin-top: 6px;
+    }
+
+    .teacher-desc a {
+      color: #007bff;
+      text-decoration: none;
+    }
+
+    .teacher-desc a:hover {
+      text-decoration: underline;
+    }
+
+    .teacher-right {
+      text-align: right;
+      width: 260px;
+      flex-shrink: 0;
+    }
+
+    .teacher-price {
+      font-size: 1.4rem;
+      font-weight: 700;
+      margin: 0 20px 0 0px;
+      text-align: justify;
+    }
+
+    .teacher-duration {
+      color: #666;
+      font-size: 0.9rem;
+      margin-bottom: 10px;
+    }
+
+    /* --- ⭐ Horizontal stats --- */
+    .teacher-stats {
+      display: flex;
+      justify-content: flex-end;
+      align-items: center;
+      gap: 18px;
+      font-size: 0.95rem;
+      color: #333;
+      margin-bottom: 15px;
+    }
+
+    .teacher-stats i {
+      color: #000;
+      margin-right: 4px;
+    }
+
+    .teacher-stats small {
+      color: #888;
+    }
+
+    .btn-trial {
+      background-color: #0d6efd;
+    color: #fff;
+    font-weight: 600;
+    border-radius: 6px;
+    padding: 10px 0;
+    width: 100%;
+    }
+
+    .btn-trial:hover {
+      background-color: #0d6efd;
+      color: #fff;
+    }
+
+    .btn-message {
+      background-color: #fff;
+      border: 2px solid #ddd;
+      color: #000;
+      font-weight: 600;
+      border-radius: 6px;
+      padding: 10px 0;
+      width: 100%;
+    }
+
+    .btn-message:hover {
+      background-color: #f8f8f8;
+      border: 2px solid #ddd;
+    }
+
+    .fav-icon {
+      color: #555;
+      font-size: 1.2rem;
+      cursor: pointer;
+      margin-left: 10px;
+    }
+
+    .fav-icon:hover {
+      color: #ff4b8b;
+    }
+
+    h4 {
+      font-weight: 700;
+      margin-bottom: 20px;
+    }
+    .stars{
+        text-align: justify;
+    }
+    ._stu{
+        margin: -20px 0 0 0;
+    }
+    a.learn {
+        color: #000;
+}
+.filter-form .nice-select .list {
+    max-height: 200px;
+    overflow-y: auto;
+}

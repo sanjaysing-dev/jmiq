@@ -1,0 +1,209 @@
+
+/* Scoped dashboard styles */
+.career-dashboard {
+  background:#f8f9fa;
+  font-family:"Segoe UI",sans-serif;
+}
+
+.career-dashboard .cd-card-box {
+  min-height:110px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  flex-direction:column;
+  cursor:pointer;
+  transition:0.3s;
+  border-radius:10px;
+  background:#fff;
+  box-shadow:0 2px 5px rgba(0,0,0,0.05);
+  width: 160px;
+}
+.career-dashboard .cd-card-box:hover {
+  background:#0d6efd;
+  color:#fff;
+  transform:translateY(-3px);
+}
+
+.career-dashboard .cd-scroll-row {
+  overflow-x:auto;
+  white-space:nowrap;
+  padding-bottom:10px;
+}
+.career-dashboard .cd-item-box {
+  display:inline-block;
+  width:140px;
+  height:100px;
+  margin-right:12px;
+  background:#f1f3f5;
+  border-radius:10px;
+  line-height:100px;
+  text-align:center;
+  font-weight:500;
+  transition:.3s;
+}
+.career-dashboard .cd-item-box:hover {
+  background:#0d6efd;
+  color:#fff;
+}
+
+.career-dashboard .cd-profile-pic {
+  width:70px;
+  height:70px;
+  background:#dee2e6;
+  border-radius:50%;
+}
+
+/* Resume & video sliders */
+.career-dashboard .resume-wrapper {
+  position:relative;
+  overflow:hidden;
+}
+.career-dashboard .resume-slider {
+  display:flex;
+  overflow-x:auto;
+  scroll-behavior:smooth;
+  scroll-snap-type:x mandatory; /* smooth snap */
+  gap: 16px; /* spacing between cards */
+}
+.career-dashboard .resume-card {
+  position:relative;
+  flex:0 0 auto;
+  width:220px;
+  height:auto;                /* fixed equal height */
+  border-radius:10px;
+  overflow:hidden;
+  box-shadow:0 2px 8px rgba(0,0,0,0.08);
+  background:#fff;
+  transition:.3s;
+  scroll-snap-align:start;
+
+  display:flex;
+  flex-direction:column;       /* stack video + title */
+}
+.career-dashboard .resume-card:hover {
+  transform:translateY(-3px);
+}
+
+/* Resume images (templates) */
+.career-dashboard .resume-card img {
+  width:100%;
+  flex:1;
+  min-height:160px;
+  object-fit:cover;
+  border-radius:10px 10px 0 0;
+}
+
+/* Video iframes (skill dev) */
+.career-dashboard .resume-card iframe,
+.career-dashboard .resume-card .ratio {
+  width:100%;
+  flex:1;
+  min-height:160px;
+  height: 160px;
+  border-radius:10px 10px 0 0;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+
+/* Overlay effect for resume preview */
+.career-dashboard .resume-card .overlay {
+  position: relative;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  opacity:0;
+  bottom: 100px;
+  transition:0.3s;
+}
+.career-dashboard .resume-card:hover .overlay {
+  opacity:1;
+}
+
+i.rotate-phone {
+  transform: rotate(95deg);
+}
+
+/* Hide native scrollbars */
+#resumeSlider,
+#skillSlider {
+  overflow-x: hidden;   /* no scroll bar */
+  scrollbar-width: none; /* Firefox */
+}
+#resumeSlider::-webkit-scrollbar,
+#skillSlider::-webkit-scrollbar {
+  display: none; /* Chrome, Safari, Edge */
+}
+
+/* Skill Development titles */
+.career-dashboard .resume-card .skill-title {
+  flex-shrink:0;
+  padding:8px;
+  text-align:center;
+  font-weight:600;
+  font-size:14px;
+  color:#333;
+  background:#fff;
+  white-space:nowrap;           /* keep single line */
+  text-overflow:ellipsis;
+   min-height: 40px;
+   -webkit-line-clamp: 2;        /* allow wrapping into 2 lines */
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* Position slider arrows in middle */
+.nav-arrowsall {
+  position:absolute;
+  top:50%;
+  left:0;
+  right:0;
+  transform:translateY(-50%);
+  display:flex;
+  justify-content:space-between;
+  z-index:20;
+}
+
+.nav-arrowsall button {
+  border-radius:50%;
+  width:38px;
+  height:38px;
+  line-height:1;
+  box-shadow:0 2px 6px rgba(0,0,0,0.25);
+  background:#fff;
+  border:none;
+  font-size:20px;
+  font-weight:bold;
+  color:#333;
+  transition:0.2s;
+  cursor:pointer;
+}
+.nav-arrowsall button:hover {
+  background:#0d6efd;
+  color:#fff;
+}
+
+/* Overlay clickable link for cards */
+.resume-card .overlay-link,
+.course-item .overlay-link {
+  position:absolute;
+  inset:0;
+  z-index:10;
+  background:transparent;
+}
+ .bg-light-blue {
+        background-color: #dcd6f7 !important;  /* light purple/blue */
+    }
+a._link {
+    display: inline-block;
+    color: #000 !important;
+}
+a.rounded-circle {
+    padding: 10px 0 0 0;
+}
+
+@media screen and (max-width: 767px) {
+div#page2 {
+    padding: 0 0 140px 0;
+}
+}

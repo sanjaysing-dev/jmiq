@@ -1,0 +1,37 @@
+/vendor/
+node_modules/
+npm-debug.log
+yarn-error.log
+error_log
+signaling-server/node_modules/
+# Laravel 4 specific
+bootstrap/compiled.php
+app/storage/
+
+# Laravel 5 & Lumen specific
+public/storage
+public/hot
+public/files
+
+# Laravel 5 & Lumen specific with changed public path
+public_html/storage
+public_html/hot
+
+storage/*.key
+.env
+Homestead.yaml
+Homestead.json
+/.vagrant
+.phpunit.result.cache
+
+robots.txt
+/public/build
+/storage/pail
+.env.backup
+.env.production
+.phpactor.json
+auth.json
+devServer/
+
+public/images/
+public/resumes/

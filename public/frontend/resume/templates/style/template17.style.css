@@ -1,0 +1,358 @@
+body {
+      font-family: Arial, sans-serif;
+      background-color: #f8f9fa;
+    }
+    .page {
+  width: 270mm;
+  height: auto;
+  min-height: 350mm;
+  background: #fff;
+  margin: 20px auto;
+  padding: 20mm;
+  box-sizing: border-box;
+  box-shadow: 0 0 8px rgba(0,0,0,0.2);
+}
+
+/* ----------- Print/Download ----------- */
+@page {
+  size: A4;
+  margin: 0;
+}
+
+@media print {
+  body {
+    background: none;
+  }
+  .page {
+    width: 210mm !important;
+    height: 297mm !important;
+    padding: 15mm;
+    margin: 0 auto;
+    box-shadow: none;
+    page-break-after: always;
+  }
+}
+
+/* ---------- Paper ---------- */
+.paper-wrap {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+}
+
+    .resume-wrapper {
+      max-width: 900px;
+      margin: 30px auto;
+      background: #fff;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+    .resume-header {
+      display: flex;
+      flex-wrap: wrap;
+    }
+    .resume-header .photo {
+      flex: 1;
+      background: url("https://via.placeholder.com/300x400") no-repeat center center;
+      background-size: cover;
+      min-height: 220px;
+    }
+    .resume-header .info {
+      flex: 2;
+      padding: 20px;
+      text-align: center;
+    margin: 75px 0 0 0;
+    }
+    .resume-header .info h2 {
+      font-weight: bold;
+          font-size: 35px;
+    }
+    .contact-bar {
+      background: #f15a24c2;
+    color: #fff;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    font-size: 14px;
+    position: relative;
+    bottom: 115px;
+    }
+    .contact-bar i {
+      margin-right: 6px;
+    }
+    .section-title {
+  font-weight: bold;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+  padding-bottom: 18px;
+  position: relative;
+  display: block;
+  letter-spacing: 1px;
+  font-size: 20px;
+}
+
+.section-title::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  height: 3px;
+  width: 100%;
+  background: linear-gradient(to right, #e67535 80px, #ddd 80px);
+  border-radius: 2px;
+}
+
+/* Education & Experience layout */
+.edu-exp-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 15px;
+}
+
+.edu-exp-date {
+  width: 100px;
+  text-align: right;
+  flex-shrink: 0;
+  font-weight: bold;
+  color: #555;
+}
+
+.edu-exp-content {
+  flex: 1;
+  margin-left: 20px;
+}
+
+.edu-exp-content b {
+  font-size: 15px;
+  color: #000;
+}
+
+.edu-exp-content small {
+  font-style: italic;
+  color: #555;
+}
+
+.edu-exp-content p {
+  margin-top: 4px;
+  margin-bottom: 0;
+  text-align: justify;
+  color: #333;
+  word-break: break-all;
+}
+
+    .resume-body {
+      padding: 20px;
+      margin: -100px 0 0px 0;
+    }
+    .skills li, .expertise li {
+      list-style: none;
+      padding: 3px 0;
+    }
+    ul.skills {
+    padding: 0;
+}
+ul.expertise {
+    padding: 0;
+}
+    .head {
+    display: flex;
+    gap: 100px;
+    }
+    ._head1 {
+    display: flex;
+    gap: 180px;
+    }
+    .head1 {
+    display: flex;
+    gap: 75px;
+    margin: 20px 0 0 0;
+    }
+    .site {
+    font-size: 16px;
+    word-break: break-all;
+    }
+    .heading {
+    margin: 15px 0px 0 135px;
+    font-size: 25px;
+    }
+    ._contact{
+      padding: 30px 0 30px 0;
+    }
+    p._profile {
+    word-break: break-all;
+    }
+    p._award {
+    word-break: break-all;
+    }
+    p._award1 {
+    word-break: break-all;
+    }
+    .language {
+  padding: 0;
+  margin: 0;
+}
+
+.language-item {
+  font-size: 16px;
+  margin-bottom: 5px;
+  color: #333;
+}
+
+.language-item b {
+  font-weight: bold;
+}
+
+.reference {
+  padding: 10px 0;
+}
+
+.reference p {
+  font-size: 15px;
+  line-height: 1.6;
+  margin: 0;
+  color: #333;
+  word-break: break-all;
+}
+
+.reference p b {
+  font-weight: bold;
+}
+
+
+/* Two-column layout for Language and Reference sections */
+.row {
+  display: flex;
+  justify-content: space-between;
+  gap: 30px; /* Adds space between the two columns */
+}
+
+.col-md-6 {
+  flex: 1; /* Ensures each column takes half the space */
+  padding: 0 15px;
+}
+/* Project Section Layout */
+.project-wrapper {
+  display: flex;
+  justify-content: space-between;
+  margin: 20px 0;
+  align-items: center;
+}
+
+.project-wrapper .project-info {
+  flex: 1;
+  margin-right: 20px;
+  
+}
+
+.project-wrapper .project-info h6 {
+  font-weight: bold;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+  padding-bottom: 18px;
+  position: relative;
+  display: block;
+  letter-spacing: 1px;
+}
+
+.project-wrapper .project-info h6::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  height: 3px;
+  width: 100%;
+  background: linear-gradient(to right, #e67535 80px, #ddd 80px);
+  border-radius: 2px;
+}
+
+.project-wrapper .project-info p {
+  text-align: justify;
+  color: #333;
+  word-break: break-all;
+}
+
+.project-wrapper .project-img {
+  flex: 1;
+}
+
+.project-wrapper .project-img img {
+  max-width: 100%;
+    height: 200px;
+    width: 350px;
+    border-radius: 5px;
+}
+/* Cover Letter Section */
+.cover-letter-wrapper {
+  margin: 50px 20px;
+}
+
+.cover-letter-content {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.cover-left {
+  flex: 1;
+  font-size: 14px;
+  color: #333;
+  min-width: 180px;
+}
+
+.cover-left p {
+  margin-bottom: 30px;
+  line-height: 1.6;
+  word-break: break-all;
+}
+
+.cover-right {
+  flex: 2;
+  font-size: 14px;
+  color: #333;
+  text-align: justify;
+}
+
+.cover-title {
+  font-weight: bold;
+  text-transform: uppercase;
+  margin-bottom: 15px;
+  position: relative;
+  display: inline-block;
+}
+
+.cover-title::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -5px;
+  height: 3px;
+  width: 100%;
+  background: linear-gradient(to right, #e67535 80px, #ddd 80px);
+  border-radius: 2px;
+}
+
+.cover-right p {
+  margin-bottom: 15px;
+  word-break: break-all;
+}
+
+.signature {
+  margin-top: 40px;
+  margin-bottom: 5px;
+  color: #666;
+}
+
+.cover-name {
+  font-weight: bold;
+  font-size: 20px;
+  margin-bottom: 0;
+}
+
+.cover-role {
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #555;
+}

@@ -1,0 +1,35 @@
+.main-content-wrapper {
+    max-width: 1320px;               /* Adjust as per your design */
+    margin: 0 auto;
+    padding-left: 2rem;
+    padding-right: 2rem;
+    box-sizing: border-box;
+    width: 100%;
+}
+
+/* ✅ Header Alignment (matches content) */
+.company-top-navbar .header-container {
+    max-width: 1320px;               /* SAME as .main-content-wrapper */
+    margin: 0 auto;
+    padding-left: 2rem;
+    padding-right: 2rem;
+    box-sizing: border-box;
+    width: 100%;
+}
+
+/* Optional: make header full width but content aligned */
+.company-top-navbar {
+    background-color: #0B1221;       /* keep your background color */
+    padding-left: 0;
+    padding-right: 0;
+}
+
+/* ✅ Responsive Fix */
+@media (max-width: 991px) {
+    .main-content-wrapper,
+    .company-top-navbar .header-container {
+        max-width: 100%;
+        padding-left: 1rem;
+        padding-right: 1rem;
+    }
+}

@@ -1,0 +1,56 @@
+@media screen and (max-width: 767px) {
+._train{
+  padding-bottom: 180px !important;
+}
+}
+
+.course-card .card {
+    border-radius: 10px;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.course-card .card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+}
+
+.video-preview {
+    background-color: #000;
+}
+
+.card-title a:hover {
+    color: #198754; /* Bootstrap success color */
+}
+.course-card .card-title {
+    font-weight: 600;
+    font-size: 1rem;
+}
+
+.video-preview {
+    border-top: 1px solid #f5f5f5;
+    border-bottom: 1px solid #f5f5f5;
+}
+
+.course-card .btn {
+    font-weight: 500;
+}
+
+._train h2 {
+    font-weight: 700;
+}
+/* 🔧 Force disable hover animation */
+.course-card,
+.course-card:hover {
+    transform: none !important;
+    box-shadow: none !important;
+    transition: none !important;
+}
+/* Default card background */
+.course-card .card {
+    background-color: #ffffff;
+}
+
+/* Hover effect — light blue background */
+.course-card:hover .card {
+    background-color: #e6f3ff !important; /* Light blue */
+}

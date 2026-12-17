@@ -1,0 +1,45 @@
+body {
+      
+      font-family: 'Poppins', sans-serif;
+    }
+    body, html {
+    overflow-x: hidden;
+}
+    .sidebar {
+      width: 230px;
+    background: #0d6efd;
+    color: #fff;
+    height: 100%;
+    position: relative;
+    left: 0;
+    bottom: 15px;
+    padding: 0 0 25px 0px;
+    
+    }
+    .sidebar a {
+      display: block;
+      color: #fff;
+      text-decoration: none;
+      padding: 12px 25px;
+      font-size: 15px;
+      border-left: 3px solid transparent;
+      position: relative;
+    }
+    .sidebar a::before {
+  content: "";
+    position: absolute;
+    left: 12px;
+    top: 0;
+    width: 192px;
+    height: 100%;
+    background: transparent;
+    transition: 0.3s;
+    border-bottom: 1px solid;
+}
+
+    
+    .footer-area.footer-area-v2 {
+    background: #000;
+    position: relative;
+    bottom: 15px;
+}

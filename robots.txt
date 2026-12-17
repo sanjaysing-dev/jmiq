@@ -1,0 +1,12 @@
+User-agent: *
+Disallow: /admin/
+Disallow: /api/
+Disallow: /password/
+Disallow: /user/
+Disallow: /dashboard/
+Disallow: /storage/
+Disallow: /useless/
+Disallow: /devServer/
+Allow: /
+
+Sitemap: https://justmyiq.com/sitemap.xml

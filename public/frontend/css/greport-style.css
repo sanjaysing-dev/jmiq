@@ -1,0 +1,449 @@
+/* ================================
+   GENERAL PAGE & LAYOUT
+================================ */
+body {
+  background: #f8f9fb;
+  font-family: 'Poppins', sans-serif;
+  color: #222;
+}
+
+body, html {
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 230px;
+  background: #1a3b5d;
+  color: #fff;
+  min-height: 100vh;
+  position: relative;
+  left: 0;
+  bottom: 15px;
+  padding-top: 20px;
+  padding-bottom: 130px;
+}
+
+.sidebar a {
+  display: block;
+  color: #fff;
+  text-decoration: none;
+  padding: 12px 25px;
+  font-size: 15px;
+  border-left: 3px solid transparent;
+  position: relative;
+}
+
+.sidebar a::before {
+  content: "";
+  position: absolute;
+  left: 12px;
+  top: 0;
+  width: 192px;
+  height: 100%;
+  background: transparent;
+  transition: 0.3s;
+  border-bottom: 1px solid rgba(255,255,255,0.2);
+}
+
+/* Main Content */
+.main-content {
+  margin: -50px 0px 0px 20px;
+  padding: 10px;
+}
+
+/* ================================
+   HEADER + REPORT CARD
+================================ */
+.report-card {
+  border: 2px solid #304160;
+  padding: 0;
+  margin: 30px auto;
+  max-width: 880px;
+  background: #fff;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+  border-radius: 6px;
+}
+
+.report-header {
+  padding: 25px 30px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  font-size: 22px;
+  font-weight: bold;
+  color: #222;
+  line-height: 1.5;
+}
+
+.report-header span {
+  display: block;
+}
+
+.report-header .iit {
+  color: #3fb96b;
+  font-weight: 600;
+  font-size: 17px;
+}
+
+.report-header .report-link {
+  font-size: 18px;
+  font-weight: 600;
+  color: #000;
+  align-self: flex-end;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.report-header .report-link:hover {
+  color: #3fb96b;
+}
+
+/* ================================
+   TIMELINE (MATCHES SAMPLE IMAGE)
+================================ */
+
+/* Wrapper with scroll */
+.timeline-wrapper {
+  width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding-bottom: 25px;
+  scrollbar-width: thin;
+  scrollbar-color: #ccc transparent;
+}
+
+.timeline-wrapper::-webkit-scrollbar {
+  height: 8px;
+}
+.timeline-wrapper::-webkit-scrollbar-thumb {
+  background: #ccc;
+  border-radius: 4px;
+}
+.timeline-wrapper::-webkit-scrollbar-thumb:hover {
+  background: #999;
+}
+
+/* Timeline container */
+.timeline-row {
+  position: relative;
+  display: block;
+  min-width: 800px;
+  width: max(1200px, calc(150px * var(--months, 6)));
+  margin: 40px 40px 80px;
+  height: 260px;
+}
+
+/* Base bar – full green like image */
+.timeline-bar {
+  position: absolute;
+  top: 130px;                 /* vertical centre of row */
+  left: 0;
+  width: 100%;
+  height: 8px;
+  background: #3bbf5b;
+  border-radius: 10px;
+  z-index: 1;
+}
+
+/* Optional coloured segments along bar */
+.progress-segment {
+  position: absolute;
+  top: 130px;
+  height: 8px;
+  border-radius: 10px;
+  z-index: 2;
+  transition: width 0.8s ease, left 0.6s ease;
+}
+
+/* Milestone base – anchored to the bar */
+.milestone {
+  position: absolute;
+  top: 134px;                 /* aligned to bar */
+  width: 120px;
+  text-align: center;
+  transform: translateX(-50%);
+  color: inherit;             /* color is set inline */
+  z-index: 3;
+}
+
+/* Shared title / meta positions */
+.milestone .title,
+.milestone .meta {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  white-space: nowrap;
+}
+
+/* Dot on the bar */
+.milestone .dot {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: currentColor;
+  box-shadow: 0 0 6px rgba(0,0,0,0.15);
+  position: absolute;
+  top: 0px;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 4;
+}
+
+/* ================= BELOW AVERAGE (0–59%) – ICON DOWN, TEXT UP ================= */
+
+.milestone-down .title {
+  top: -126px;                 /* month above bar */
+  font-weight: 700;
+  font-size: 21px;
+}
+
+
+
+/* “Below Average / Need to Improve” above the bar */
+.milestone-below .title::after {
+  content: "Below Average\A Need to Improve";
+  display: block;
+  white-space: pre-line;
+  font-size: 11px;
+  font-weight: 500;
+  margin-top: 2px;
+}
+
+/* Line going down from bar */
+.milestone-down .connector {
+  width: 2px;
+  height: 67px;
+  background: currentColor;
+  position: absolute;
+  top: 6px;                   /* just under bar */
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 2;
+}
+
+/* Icon BELOW bar */
+.milestone-down .status-icon {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  border: 6px solid currentColor;
+  background: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 30px;
+  color: currentColor;
+  position: absolute;
+  top: 72px;
+  left: 50%;
+  transform: translateX(-50%);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* ================= GOOD / EXCELLENT (60%+) – ICON UP, TEXT DOWN ================= */
+
+.milestone-up .connector {
+  width: 2px;
+  height: 60px;
+  background: currentColor;
+  position: absolute;
+  top: -55px;                 /* up from bar */
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 2;
+}
+
+/* Icon ABOVE bar */
+.milestone-up .status-icon {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  border: 6px solid currentColor;
+  background: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 30px;
+  color: currentColor;
+  position: absolute;
+  top: -120px;
+  left: 50%;
+  transform: translateX(-50%);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Month & text BELOW bar */
+.milestone-up .title {
+  top: 20px;
+  font-weight: 700;
+  font-size: 15px;
+}
+
+/* We hide the raw % text and use pseudo text */
+.milestone-up .meta {
+  top: 40px;
+  font-size: 0;
+}
+
+/* 60–79% – “Good Performance / Keep it Up” */
+.milestone-good .meta::after {
+  content: "Good Performance\A Keep it Up";
+  display: block;
+  white-space: pre-line;
+  font-size: 11px;
+  font-weight: 500;
+}
+
+/* 80%+ – “Excellent / Maintain Same” */
+.milestone-excellent .meta::after {
+  content: "Excellent\A Maintain Same";
+  display: block;
+  white-space: pre-line;
+  font-size: 11px;
+  font-weight: 500;
+}
+
+/* Hover on both icon types */
+.status-icon:hover {
+  transform: translateX(-50%) scale(1.08);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+}
+
+/* ================================
+   CHART SECTION & BUTTONS
+================================ */
+.new_row {
+  padding: 25px 10px 45px 20px;
+}
+
+.new_btn {
+  width: 33%;
+}
+
+.chart-card {
+  padding: 20px 20px 145px 20px;
+}
+
+canvas#classChart {
+  height: 400px !important;
+  width: 870px !important;
+}
+
+._view_btn {
+  border: 2px solid #000;
+  border-radius: unset;
+  font-weight: 600;
+}
+
+/* ================================
+   SIDEBAR, FOOTER & INPUTS
+================================ */
+.footer-area.footer-area-v2 {
+  background: #000;
+  position: relative;
+  bottom: 15px;
+}
+
+a.rounded-circle {
+  padding: 10px 0 0 0;
+}
+
+input, select, textarea, .nice-select {
+  width: 100%;
+  height: 21px;
+  background-color: transparent;
+  border: 1px solid #ece2e2 !important;
+  color: #444;
+  border-radius: 0;
+  font-size: 14px;
+  font-weight: 500;
+  padding: 1.375rem 2.25rem 1.375rem .75rem !important;
+}
+
+/* ================================
+   RESPONSIVE FIXES
+================================ */
+@media (max-width: 992px) {
+  .report-header {
+    font-size: 18px;
+  }
+
+  .timeline-row {
+    margin: 30px 15px 60px;
+    height: 240px;
+    width: max(900px, calc(130px * var(--months, 6)));
+  }
+
+  .milestone .title {
+    font-size: 13px;
+  }
+
+  .status-icon {
+    width: 55px;
+    height: 55px;
+    font-size: 22px;
+  }
+}
+
+/* ================================
+   SMOOTH SCROLLBAR / OTHER
+================================ */
+.timeline-wrapper::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.chart-container {
+  width: 100%;
+  height: 300px !important;
+}
+
+.side-text {
+  background: #fff;
+  padding: 20px;
+  margin-top: 30px;
+  border: 2px solid #304160;
+  border-radius: unset;
+  text-overflow: ellipsis;
+  word-wrap: break-word;
+  word-break: break-word;
+}
+
+.expert-text strong {
+  display: block;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  word-break: break-word;
+  white-space: normal;
+  max-height: 6em;
+  line-height: 1.5em;
+}
+
+.nice-select {
+  overflow: visible !important;
+}
+
+.nice-select .list {
+  max-height: 200px !important;
+  overflow-y: auto !important;
+}
+.status-inner-icon {
+    width: 43px;
+    height: 43px;
+    object-fit: contain;
+}
+
+.milestone .metan {
+    position: absolute;
+    top: 0px;          /* distance from bar — adjust if needed */
+    left: 33%;
+    transform: translateX(-50%);
+    font-size: 14px;
+    font-weight: 700;
+    color: inherit;      /* uses milestone color */
+    white-space: nowrap;
+}
+

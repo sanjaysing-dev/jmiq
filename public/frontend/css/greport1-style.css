@@ -1,0 +1,406 @@
+body {
+      background: #f2f2f2;
+      font-family: 'Poppins', sans-serif;
+    }
+    body, html {
+    overflow-x: hidden;
+}
+    .sidebar {
+      width: 230px;
+      background: #1a3b5d;
+      color: #fff;
+      min-height: 100vh;
+      position: fixed;
+      top: 0;
+      left: 0;
+      padding-top: 20px;
+    }
+    .sidebar a {
+      display: block;
+      color: #fff;
+      text-decoration: none;
+      padding: 12px 25px;
+      font-size: 15px;
+      border-left: 3px solid transparent;
+      position: relative;
+    }
+    .sidebar a::before {
+  content: "";
+    position: absolute;
+    left: 12px;
+    top: 0;
+    width: 192px;
+    height: 100%;
+    background: transparent;
+    transition: 0.3s;
+    border-bottom: 1px solid;
+}
+
+    .main-content {
+      margin-left: 230px;
+      padding: 10px;
+    }
+    .header-right {
+      background: #6b1c83;
+      color: #fff;
+      width: 45px;
+      height: 45px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: bold;
+      position: absolute;
+      top: 15px;
+      right: 20px;
+    }
+    
+    .card-section {
+      background: #fff;
+      border-radius: 8px;
+      padding: 20px;
+      
+    }
+    .side-text {
+      background: #fff;
+      padding: 20px;
+      margin-top: 30px;
+      border: 2px solid #304160;
+      border-radius: unset;
+    }
+    .chart-container {
+      width: 100%;
+      height: 300px;
+    }
+    .container {
+      display: flex;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .card {
+      background: #f2f2f2;
+    border: 1px solid #000;
+    border-radius: unset;
+    width: 48%;
+    padding: 30px;
+    box-sizing: border-box;
+    }
+
+    .card h2 {
+      text-align: center;
+      font-size: 20px;
+      margin-bottom: 30px;
+      font-weight: 700;
+    }
+
+    .card p {
+      text-align: center;
+      font-size: 18px;
+      color: #333;
+    }
+
+    /* Language Mastery Grid */
+    .language-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 15px;
+      justify-items: center;
+    }
+
+    /* Progress Circle */
+    .progress-circle {
+      position: relative;
+      width: 100px;
+      height: 100px;
+      border-radius: 50%;
+      background: conic-gradient(#e74c3c 0% 0%, #ddd 0% 100%);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .progress-circle::before {
+      content: "";
+      position: absolute;
+      width: 80px;
+      height: 80px;
+      background: #fff;
+      border-radius: 50%;
+    }
+
+    .progress-value {
+      position: relative;
+      font-size: 20px;
+      font-weight: bold;
+      color: #000;
+    }
+
+    .label {
+      text-align: center;
+      font-size: 16px;
+      margin-top: 10px;
+      color: #333;
+    }
+
+    /* Specific colors & percentages */
+    .english {
+      background: conic-gradient(#c70039 0% 95%, #c6c3c3 95% 100%);
+    }
+
+    .french {
+      background: conic-gradient(#e75480 0% 75%, #c6c3c3 75% 100%);
+    }
+
+    .hindi {
+      background: conic-gradient(#f39c12 0% 55%, #c6c3c3 55% 100%);
+    }
+
+    .german {
+      background: conic-gradient(#ff7b00 0% 50%, #c6c3c3 50% 100%);
+    }
+      h1 {
+    font-size: 1.5em;
+    font-weight: bold;
+    margin: 50px 0 0 60px;
+    text-align: left;
+  }
+
+  .wrapper {
+    width: 820px;
+    margin: 0 auto;
+    position: relative;
+    height: 420px;
+  }
+
+  .donut {
+    position: absolute;
+    width: 150px;
+    height: 150px;
+    text-align: center;
+  }
+
+  /* Donut positions */
+  .donut.yellow { top: 70px; left: 155px; }   /* Left */
+  .donut.red { top: 60px; left: 310px; }      /* Right */
+  .donut.green { top: 210px; left: 240px; }   /* Bottom center */
+
+  /* Donut values */
+  .donut-value {
+    position: absolute;
+    left: 0;
+    width: 100%;
+    top: 55px;
+    font-size: 1.5em;
+    font-weight: bold;
+  }
+  .donut.yellow .donut-value { color: #f6c23e; }
+  .donut.red .donut-value { color: #c95e4a; }
+  .donut.green .donut-value { color: #4a9b8d; }
+
+  /* Connector lines */
+  .conn-yellow {
+    position: absolute;
+    top: 72px;
+    left: 140px;
+    z-index: 2;
+  }
+  .conn-red {
+    position: absolute;
+    top: 75px;
+    left: 430px;
+    z-index: 2;
+  }
+  .conn-green {
+    position: absolute;
+    top: 315px;
+    left: 325px;
+    z-index: 2;
+    transform: rotate(-180deg);
+  }
+
+  /* Label headings */
+  .label-yellow, .label-red, .label-green {
+    position: absolute;
+    font-size: 1.1em;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+  }
+
+  .label-yellow { left: -45px; top: 60px; color: #f6c23e; text-align: right; width: 180px; position: relative;}
+  .label-yellow::after {
+    content: "";
+    position: absolute;
+    left: 45px;
+    bottom: 1px;
+    width: 75%;
+    height: 2px;
+    border-radius: 2px;
+    border-bottom: 2px solid #000;
+}
+  .label-red { left: 505px; top: 65px; color: #c95e4a; position: relative;}
+  .label-red::after {
+    content: "";
+    position: absolute;
+    left: 1px;
+    bottom: 0px;
+    width: 16%;
+    height: 2px;
+    border-radius: 2px;
+    border-bottom: 2px solid #000;
+}
+  .label-green { left: 425px; top: 245px; color: #4a9b8d; position: relative; }
+  .label-green::after {
+    content: "";
+    position: absolute;
+    left: 1px;
+    bottom: 0px;
+    width: 16%;
+    height: 2px;
+    border-radius: 2px;
+    border-bottom: 2px solid #000;
+}
+  /* Descriptions */
+  .desc-yellow, .desc-red, .desc-green {
+    position: absolute;
+    color: #666;
+    font-size: 0.95em;
+    width: 200px;
+    line-height: 1.3em;
+  }
+
+  .desc-yellow { left: -62px; top: 90px; padding: 0 0px 0 75px; text-align: right; }
+  .desc-red { left: 505px; top: 125px; padding: 0 75px 0 0px; }
+  .desc-green { left: 426px; top: 330px; padding: 0 75px 0 0px; }
+  @media (max-width: 991px) {
+
+  .sidebar {
+    width: 100%;
+    position: relative;
+    min-height: auto;
+    padding: 10px 0;
+    text-align: center;
+  }
+
+  .sidebar a {
+    display: inline-block;
+    padding: 10px 15px;
+    font-size: 14px;
+  }
+
+  .main-content {
+    margin-left: 0;
+    padding-top: 20px;
+  }
+
+  .container {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .card {
+    width: 100%;
+    padding: 20px;
+  }
+
+  h1 {
+    text-align: center;
+    margin: 20px 0;
+    font-size: 1.6rem;
+  }
+
+  /* ✅ Donut Chart Section Responsive */
+  .wrapper {
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+  }
+
+  .donut {
+    position: relative;
+    margin: 20px auto;
+  }
+
+  .label-yellow, .label-red, .label-green,
+  .desc-yellow, .desc-red, .desc-green,
+  .conn-yellow, .conn-red, .conn-green {
+    position: static;
+    text-align: center;
+    margin-top: 5px;
+    width: 100%;
+  }
+
+  /* ✅ Better spacing */
+  .donut-value {
+    font-size: 1.2rem;
+  }
+
+  .desc-yellow, .desc-red, .desc-green {
+    padding: 0;
+    max-width: 260px;
+    margin: 5px auto 15px;
+  }
+}
+
+/* ✅ Extra small devices */
+@media (max-width: 576px) {
+  body {
+    font-size: 14px;
+  }
+
+  .progress-circle {
+    width: 100px;
+    height: 100px;
+  }
+
+  .progress-value {
+    font-size: 16px;
+  }
+
+  .language-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+/* ✅ Responsive Fix for Chart Section (Right Side Empty Column) */
+@media (max-width: 991px) {
+  .new_row {
+    flex-direction: column;
+  }
+
+  .new_row .col-6 {
+    width: 100% !important;
+  }
+
+  .wrapper {
+    order: 1;
+  }
+}
+
+@media (max-width: 768px) {
+  .chart-bottom {
+    gap: 10px;
+    padding: 10px 0;
+  }
+
+  .chart-item {
+    max-width: 45px;
+  }
+
+  .x-label {
+    font-size: 10px;
+  }
+}
+
+@media (max-width: 576px) {
+  .chart-item {
+    max-width: 35px;
+  }
+
+  .chart-bottom {
+    justify-content: space-around;
+    gap: 8px;
+  }
+}

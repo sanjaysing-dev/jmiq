@@ -1,0 +1,12 @@
+.pagination {
+  margin-left: 20px; /* adds gap between results text and pagination */
+}
+a.rounded-circle {
+    padding: 10px 0 0 0;
+}
+
+@media (max-width: 768px) {
+._qa {
+    padding: 0px 0px 130px 20px;
+}
+}
